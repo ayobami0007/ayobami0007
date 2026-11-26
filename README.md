@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Ayobami 👋
+I'm a Frontend Developer passionate about building responsive, practical web applications that solve real-world problems.
+I work primarily with JavaScript, React, Next.js, and TypeScript, and enjoy turning ideas into functional products through clean, maintainable code.
+🛠️ Tech Stack
 
-<!--
-**ayobami0007/ayobami0007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* Languages: JavaScript, TypeScript
+* Frontend: React, Next.js, HTML, CSS, Tailwind CSS
+* Tools & Technologies: Git, GitHub, REST APIs
 
-Here are some ideas to get you started:
+🌱 Currently Working On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Building and improving real-world web applications.
+* Strengthening my understanding of data structures and algorithms.
+* Improving my software engineering skills through consistent practice and project work.
+
+🤝 Connect With Me
+
+* Portfolio: sarportfolio-five.vercel.app
+* LinkedIn: https://www.linkedin.com/in/sarah-ajeigbe/
+* GitHub: @ayobami0007    
